@@ -34,7 +34,7 @@ export default function App() {
   return (<>
     <a className="skip" href="#main">Skip to content</a>
     <header className="nav"><div className="wrap navin">
-      <a href="#home" className="brand" onClick={event => scrollToSection(event, 'home')}>Rahul Zala</a>
+      <a href="#home" className="brand" onClick={event => scrollToSection(event, 'home')}>{site.name}</a>
       <button className="burger" aria-label="Menu" aria-expanded={open} onClick={() => setOpen(!open)}><span /><span /></button>
       <nav className={open ? 'links open' : 'links'}>
         {C.nav.map(([l, id]) => <a key={id} href={`#${id}`} onClick={event => { setOpen(false); scrollToSection(event, id) }}>{l}</a>)}
@@ -55,13 +55,16 @@ export default function App() {
           </div>
         </div>
         <div className="photo">
-          {site.images.profile ? <img src={site.images.profile} srcSet={`${site.images.profileSmall} 480w, ${site.images.profile} 800w`} sizes="(max-width: 860px) 340px, 400px" width="800" height="1000" alt={site.images.profileAlt} decoding="async" fetchpriority="high" /> :
-            <div className="ph"><strong>Rahul Zala</strong><span>{site.status}</span><small>Set images.profile in src/config.js</small></div>}
+          {site.images.profile ? <>
+            <img src={site.images.profile} srcSet={`${site.images.profileSmall} 480w, ${site.images.profile} 800w`} sizes="(max-width: 860px) 340px, 400px" width="800" height="1000" alt={site.images.profileAlt} decoding="async" fetchpriority="high" />
+            <span className="photo-name">{site.name}</span>
+          </> :
+            <div className="ph"><strong>{site.name}</strong><span>{site.status}</span><small>Set images.profile in src/config.js</small></div>}
         </div>
       </div></section>
 
       <section id="about"><div className="wrap">
-        <Head kicker="About" title="About Rahul" />
+        <Head kicker="About" title={`About ${site.name}`} />
         <div className="two">
           <Reveal>{C.about.map((p, i) => <p key={i} className="body">{p}</p>)}</Reveal>
           <Reveal><div className="tags">{C.aboutTags.map(t => <span key={t}>{t}</span>)}</div></Reveal>
@@ -135,7 +138,7 @@ export default function App() {
     </main>
 
     <footer><div className="wrap foot">
-      <div><b>Rahul Zala</b><p>{site.roles}</p><p>ZepGo</p></div>
+      <div><b>{site.name}</b><p>{site.roles}</p><p>ZepGo</p></div>
       <div className="flinks"><a href={site.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a><a href={site.github} target="_blank" rel="noopener noreferrer">GitHub</a><a href={mail}>Email</a></div>
       <small>Copyright 2026 Rahul Zala</small>
     </div></footer>

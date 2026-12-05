@@ -123,7 +123,7 @@ export const nav = [['Home','home'],['About','about'],['ZepGo','zepgo'],['Experi
 
 // ---- SEO (single source for <title>, meta, JSON-LD, llms.txt) ----
 export const seo = {
-  title: 'Rahul Zala | Android & Kotlin Multiplatform Lead, Ahmedabad',
+  title: 'Rahul Zala',
   description: 'Rahul Zala is an Ahmedabad-based Mobile Tech Lead and founder of ZepGo, building Android, Kotlin Multiplatform and Flutter products.',
   ogDescription: 'Mobile Tech Lead and founder of ZepGo. Android, Kotlin Multiplatform and Flutter products, from POS and kiosk systems to education and healthcare apps.',
 }
