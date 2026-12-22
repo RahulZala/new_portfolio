@@ -83,14 +83,23 @@ export default function App() {
         <Head className="cofounder-head" kicker="Co-Founder" title="Koli Saptapadi" />
         <div className="two">
           <Reveal>{C.koliSaptapadi.body.map((p, i) => <p key={i} className="body">{p}</p>)}
+            <div className="tags">{C.koliSaptapadi.focus.map(t => <span key={t}>{t}</span>)}</div>
             <a className="btn primary mt" href={C.koliSaptapadi.website} target="_blank" rel="noopener noreferrer">{C.koliSaptapadi.ctaLabel}</a>
           </Reveal>
           <Reveal><div className="logo"><img src={site.images.koliLogo} alt="Koli Saptapadi logo" width="353" height="520" loading="lazy" decoding="async" /></div></Reveal>
         </div>
+        <Head className="cofounder-head" kicker="Co-Founder" title="Appora Technologies" sub={C.appora.subtitle} />
+        <div className="two">
+          <Reveal>{C.appora.body.map((p, i) => <p key={i} className="body">{p}</p>)}
+            <div className="tags">{C.appora.focus.map(t => <span key={t}>{t}</span>)}</div>
+            <a className="btn primary mt" href={C.appora.website} target="_blank" rel="noopener noreferrer">{C.appora.ctaLabel}</a>
+          </Reveal>
+          <Reveal><div className="logo"><img src={C.appora.logo} alt="Appora Technologies logo" width="768" height="768" loading="lazy" decoding="async" /></div></Reveal>
+        </div>
       </div></section>
 
       <section id="experience"><div className="wrap">
-        <Head kicker="Experience" title="Career" sub="5+ Years of Professional Software Development Experience" />
+        <Head kicker="Experience" title="Career" sub="5+ years across Android development, Flutter apps for Android and iOS, full-stack APIs, and product delivery." />
         <div className="timeline">{C.experience.map(e => (
           <Reveal key={e.role + e.period} className="tl">
             <div className="when">{e.period}{e.current && <em> · Current</em>}</div>
@@ -99,12 +108,14 @@ export default function App() {
       </div></section>
 
       <section id="work" className="band"><div className="wrap">
-        <Head kicker="Selected work" title="Selected Work Across 10+ Products" sub="Applications developed across enterprise, education, healthcare and AI." />
+        <Head kicker="Selected work" title="Selected Work Across 20+ Products" sub="Applications developed across enterprise, education, healthcare and AI." />
         {C.projects.map(g => (
           <Reveal key={g.group}><div className="group"><h3>{g.group}</h3>
             <div className="plist">{g.items.map(p => (
               <div className="proj" key={p.name}><div className="ptop"><b>{p.name}</b><small>{p.tech}</small></div>
-                <p>{p.desc}</p>{p.caps && <p className="caps">{p.caps}</p>}</div>))}</div>
+                <p>{p.desc}</p>{p.caps && <p className="caps">{p.caps}</p>}
+                {p.links && <div className="project-links">{p.links.map(link => <a key={link.label} href={link.url} target="_blank" rel="noopener noreferrer">{link.label}</a>)}</div>}
+              </div>))}</div>
           </div></Reveal>))}
         <Head kicker="Case studies" title="Engineering in Practice" sub="Real client projects built for production and used in day-to-day operations—not demo concepts." />
         <div className="cases">{C.caseStudies.map(c => (

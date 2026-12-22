@@ -31,13 +31,14 @@ const graph = [
   { '@type': 'ProfilePage', '@id': `${home}#profile`, url: home, name: seo.title, dateModified: site.updated, isPartOf: { '@id': `${home}#website` }, mainEntity: { '@id': personId } },
   {
     '@type': 'Person', '@id': personId, name: site.name, url: home, image: abs(site.images.profile),
-    jobTitle: ['Mobile Tech Lead', 'Software Engineer', 'Founder'],
-    description: 'Ahmedabad-based software engineer and founder specializing in Android, Kotlin Multiplatform, Flutter and product engineering.',
+    jobTitle: ['Co-Founder', 'Technology Lead', 'Cross-Platform App Developer', 'Full-Stack Developer', 'Product Manager'],
+    description: 'Ahmedabad-based cross-platform app developer for Android and iOS, full-stack API developer, product manager, and Appora Technologies Co-Founder.',
     address: { '@type': 'PostalAddress', addressLocality: 'Ahmedabad', addressRegion: 'Gujarat', addressCountry: 'IN' },
     sameAs: [site.linkedin, site.github],
-    knowsAbout: ['Android development', 'Kotlin', 'Kotlin Multiplatform', 'Compose Multiplatform', 'Jetpack Compose', 'Flutter', 'Mobile application development', 'Product engineering'],
+    knowsAbout: ['Android development', 'iOS development', 'Flutter', 'Kotlin', 'Kotlin Multiplatform', 'Compose Multiplatform', 'Jetpack Compose', 'Full-stack API development', 'Product management', 'Mobile application development', 'Product engineering'],
     alumniOf: C.education.map((e) => ({ '@type': 'EducationalOrganization', name: e.school })),
   },
+  { '@type': 'Organization', '@id': `${home}#appora`, name: 'Appora Technologies', url: C.appora.website, founder: { '@id': personId } },
   { '@type': 'Organization', '@id': `${home}#zepgo`, name: 'ZepGo', url: C.zepgo.ctaUrl, founder: { '@id': personId } },
   { '@type': 'Organization', '@id': `${home}#koli-saptapadi`, name: 'Koli Saptapadi', url: C.koliSaptapadi.website, founder: { '@id': personId } },
 ]

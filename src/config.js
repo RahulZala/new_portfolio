@@ -1,38 +1,40 @@
 // All editable site content lives here.
 export const site = {
   name: 'Rahul Zala',
-  roles: 'Founder • Mobile Tech Lead • Full-Stack Product Developer',
-  status: 'Founder • Mobile Tech Lead • Product Engineer • Mobile App Developer',
-  headline: 'Building Mobile & Multiplatform Products That Solve Real-World Problems.',
-  intro: 'Android developer and product engineer with hands-on experience in backend development, API integration, deployment, and complete product management.',
-  zepgoLine: 'Founder of ZepGo, building technology-driven mobility solutions for real-world transportation.',
+  roles: 'Founder • Cross-Platform App Developer • Full-Stack API Developer • Product Manager',
+  status: 'Founder • Android, iOS & Flutter • Full-Stack APIs • Product Manager',
+  headline: 'Building Cross-Platform Apps and Full-Stack Products for Real-World Problems.',
+  intro: 'Cross-platform app developer for Android and iOS using Flutter, and full-stack API developer with hands-on experience in product management, backend development, deployment, and end-to-end product delivery.',
+  zepgoLine: 'Founder of ZepGo and Co-Founder of Koli Saptapadi, building products for mobility and the matrimonial space.',
   location: 'Ahmedabad, Gujarat, India',
   email: 'zalarahul000@gmail.com',
   linkedin: 'https://www.linkedin.com/in/rahul-zala/',
   github: 'https://github.com/RahulZala',
   // Change this one line when you move to a custom domain (canonical, sitemap, OG, llms.txt all follow it).
   siteUrl: 'https://rahulzala.netlify.app',
-  updated: '2026-11-07', // sitemap <lastmod>: update when content changes
+  updated: '2026-12-22', // sitemap <lastmod>: update when content changes
   images: {
-    profile: '/per-800.webp', profileSmall: '/per-480.webp', profileAlt: 'Portrait of Rahul Zala, mobile tech lead and founder of ZepGo',
+    profile: '/per-800.webp', profileSmall: '/per-480.webp', profileAlt: 'Portrait of Rahul Zala, Co-Founder and Technology Lead at Appora Technologies and founder of ZepGo',
     zepgoLogo: '/zepgo-logo.webp', koliLogo: '/koli-saptapadi-logo.webp', og: '/og-image.jpg',
   },
 }
 
 export const about = [
-  'I started with Android application development and backend development using PHP, and later worked on backend migration to Node.js and Express. I handle the complete development lifecycle — from application development and backend integration to deployment, production management, debugging, and ongoing maintenance.',
+  'I build cross-platform mobile applications for Android and iOS with Flutter, alongside native Android products. My full-stack work spans backend and API development with PHP and Node.js/Express, database integration, deployment, production management, debugging, and ongoing maintenance.',
   'I work across the complete product lifecycle — requirements, architecture, Android/Flutter development, backend/API development, database integration, third-party integrations, testing, deployment, production debugging, maintenance, and continuous improvement.',
-  'I started as a freelance software developer in 2021, moved into professional Android development, grew into a Senior Android Developer building enterprise apps, and since May 2026 I lead Android and Kotlin Multiplatform work as Mobile Tech Lead at XcelTec Interactive.',
+  'I started as a freelance software developer in 2021, moved into professional Android development, progressed into team leadership for enterprise Android projects, and since December 2026 have been Co-Founder and Technology Lead at Appora Technologies.',
 ]
-export const aboutTags = ['Android','Flutter','Kotlin Multiplatform','Product Engineering','PHP','REST APIs','Node.js','Express.js','MySQL','SQLite','Firebase','API Integration','Kotlin','Java','Jetpack Compose','Compose Multiplatform','Dart','Cross-Platform Development','MVVM','Clean Architecture','Coroutines / Flow','Room / SQLDelight','Retrofit','Hilt / Dagger','CI/CD']
+export const aboutTags = ['Android','iOS','Flutter','Cross-Platform Development','Full-Stack API Development','Product Management','Kotlin Multiplatform','Product Engineering','PHP','REST APIs','Node.js','Express.js','MySQL','SQLite','Firebase','API Integration','Kotlin','Java','Jetpack Compose','Compose Multiplatform','Dart','MVVM','Clean Architecture','Coroutines / Flow','Room / SQLDelight','Retrofit','Hilt / Dagger','CI/CD']
 
 export const zepgo = {
   title: 'Founder — ZepGo',
-  subtitle: 'Founder & Technology Lead at ZepGo',
+  subtitle: 'Founder leading Technology, Operations & Business at ZepGo',
   body: [
-    'Building and managing the technology side of ZepGo, including product development, mobile applications, backend integrations, deployment, production management, and ongoing technical operations.',
+    'Founder of ZepGo, an electric mobility company serving intra-city and inter-city transportation, overseeing technology, day-to-day operations, and business management.',
+    'Manage customer and driver segments, operational workflows, and company compliance while guiding product and platform development.',
+    'Implement ONDC platform capabilities and a comprehensive CMS, while supporting marketing, mobile apps, backend integrations, deployments, and ongoing service operations.',
   ],
-  focus: ['Electric mobility','Inter-city transportation','Booking','EV operations','Scalable digital systems'],
+  focus: ['Electric mobility','Intra-city & inter-city transportation','Customer & driver operations','Company compliance','Business operations','Marketing & growth','ONDC platform implementation','Comprehensive CMS','Booking','EV operations','Scalable digital systems'],
   ctaLabel: 'Explore ZepGo',
   ctaUrl: 'https://zepgo.co.in',
 }
@@ -41,16 +43,30 @@ export const koliSaptapadi = {
   title: 'Co-Founder — Koli Saptapadi',
   website: 'https://kolisaptapadi.netlify.app/',
   body: [
-    'Co-Founder and technology contributor at Koli Saptapadi, working on the matrimonial platform and its application ecosystem.',
-    'Responsible for application development, backend integration, deployment, technical maintenance, and continuous product improvements.',
+    'Co-Founder and technology contributor at Koli Saptapadi, a matrimonial platform with a mobile application ecosystem.',
+    'Contribute as an Android app developer across product features, backend/API integration, deployment, production maintenance, and ongoing product improvements.',
   ],
+  focus: ['Matrimonial Platform', 'Product Development', 'Mobile Apps', 'Backend Integration', 'Deployment & Maintenance'],
   ctaLabel: 'Visit Koli Saptapadi',
+}
+
+export const appora = {
+  title: 'Co-Founder — Appora Technologies',
+  subtitle: 'Co-Founder & Technology Lead',
+  website: 'https://apporatechnologies.com/',
+  logo: '/appora-logo.jpeg',
+  body: [
+    'Co-Founder and Technology Lead at Appora Technologies, shaping technology strategy and guiding full-stack development and product engineering.',
+    'Working on AI solutions and building practical technology products for the company and its clients.',
+  ],
+  focus: ['Technology Strategy', 'Full-Stack Development', 'Product Engineering', 'AI Solutions'],
+  ctaLabel: 'Visit Appora Technologies',
 }
 
 export const experience = [
   { role: 'Mobile Tech Lead', org: 'XcelTec Interactive Pvt. Ltd.', period: 'May 2026 – September 2026',
     points: ['Leading a team of Android, Flutter and KMP developers: system architecture, code reviews and mentoring.','Android → Kotlin Multiplatform and Compose Desktop migration, keeping feature parity and shared business logic.','Enterprise POS, Kiosk and KDS with offline synchronization, payment integration, thermal printing and real-time communication.','Compose Multiplatform apps for mobile and desktop, delivered with CI/CD and Agile practices.'] },
-  { role: 'Sr. Android Developer', org: 'XcelTec Interactive Pvt. Ltd.', period: 'July 2023 – April 2026',
+  { role: 'Android Team Lead', org: 'XcelTec Interactive Pvt. Ltd.', period: 'July 2023 – April 2026',
     points: ['Enterprise Android apps in Kotlin, Java, Jetpack Compose, MVVM, Coroutines, Room, Retrofit and Firebase.','Offline-first architecture, payment gateways, WebSocket communication, barcode/QR scanning and background sync.','POS, Kiosk, KDS, food ordering, healthcare and education domains.'] },
   { role: 'Jr. Android Developer', org: 'Zignuts Technolab Pvt. Ltd.', period: 'January 2022 – July 2023',
     points: ['Native Android apps in Java and Kotlin, plus professional cross-platform application development with Flutter and Dart.'] },
@@ -59,7 +75,7 @@ export const experience = [
 ]
 
 export const skills = [
-  { name: 'Android Development', items: ['Android','Kotlin','Java','Jetpack Compose','Flutter'] },
+  { name: 'Mobile App Development', items: ['Android','iOS','Flutter','Kotlin','Java','Jetpack Compose'] },
   { name: 'Multiplatform', items: ['Kotlin Multiplatform','Compose Multiplatform','Compose Desktop'] },
   { name: 'Backend Development', items: ['PHP','REST APIs','Node.js','Express.js','Laravel','Retrofit'] },
   { name: 'Database & Services', items: ['MySQL','SQLite','Firebase','API Integration','Room','SQLDelight','MongoDB','Realm'] },
@@ -70,30 +86,36 @@ export const skills = [
 
 export const projects = [
   { group: 'Enterprise & POS', items: [
-    { name: 'Truffle POS', tech: 'Android', desc: 'Food ordering application for restaurants, including a customizable India edition.' },
-    { name: 'Truffle KDS', tech: 'Kotlin', desc: 'Kitchen display and cloud kitchen platform.', caps: 'Pusher real-time updates, TCP/IP thermal kitchen & receipt printing' },
-    { name: 'Truffle Kiosk', tech: 'Kotlin', desc: 'Self-service food ordering for restaurants.', caps: 'Datacap and Elavon hardware payments, ITC payment, thermal printing' },
-    { name: 'Truffle User', tech: 'Kotlin', desc: 'Food ordering app with table reservation.', caps: 'Datacap & Monarch payments, ITC, FCM, Pusher' },
-    { name: 'Chfbites User / KDS', tech: 'Kotlin', desc: 'Online food ordering and cloud kitchen apps.', caps: 'Cardknox payments, webhook order tracking, Pusher, thermal printing' },
+    { name: 'Truffle POS', tech: 'Android', desc: 'Food ordering application for restaurants, including a customizable India edition.', links: [{ label: 'Play Store', url: 'https://play.google.com/store/apps/details?id=com.trufflepos.app' }] },
+    { name: 'Truffle KDS', tech: 'Kotlin', desc: 'Kitchen display and cloud kitchen platform.', caps: 'Pusher real-time updates, TCP/IP thermal kitchen & receipt printing', links: [{ label: 'Play Store', url: 'https://play.google.com/store/apps/details?id=com.trufflekds' }] },
+    { name: 'Truffle Kiosk', tech: 'Kotlin', desc: 'Self-service food ordering for restaurants.', caps: 'Datacap and Elavon hardware payments, ITC payment, thermal printing', links: [{ label: 'Play Store', url: 'https://play.google.com/store/apps/details?id=com.trufflekiosk.app' }] },
+    { name: 'Truffle User', tech: 'Kotlin', desc: 'Food ordering app with table reservation.', caps: 'Datacap & Monarch payments, ITC, FCM, Pusher', links: [{ label: 'Play Store', url: 'https://play.google.com/store/apps/details?id=com.truffleuser.app' }] },
+    { name: 'Chfbites User / KDS', tech: 'Kotlin', desc: 'Online food ordering and cloud kitchen apps.', caps: 'Cardknox payments, webhook order tracking, Pusher, thermal printing', links: [
+      { label: 'User App', url: 'https://play.google.com/store/apps/details?id=com.user.chefbites' },
+      { label: 'KDS App', url: 'https://play.google.com/store/apps/details?id=com.kds.chefbites' },
+    ] },
   ]},
   { group: 'Education', items: [
-    { name: 'ES Student Portal', tech: 'Kotlin, Hilt, MVVM', desc: 'Portal for progress reports, attendance, results, study material, schedules, entry tests and chat.', caps: 'Navigation Component, Media3, FCM, Crashlytics' },
-    { name: 'ES Camps', tech: 'Java, RxJava, MVC', desc: 'School trip itineraries, accommodation, emergency contacts and map locations.' },
-    { name: 'Adhyayan OTC', tech: 'Flutter, GetX', desc: 'Cross-platform education app with video lessons, e-content, quizzes and courses.' },
+    { name: 'ES Student Portal', tech: 'Kotlin, Hilt, MVVM', desc: 'Portal for progress reports, attendance, results, study material, schedules, entry tests and chat.', caps: 'Navigation Component, Media3, FCM, Crashlytics', links: [{ label: 'Play Store', url: 'https://play.google.com/store/apps/details?id=com.esdubai.student.app' }] },
+    { name: 'ES Camps', tech: 'Java, RxJava, MVC', desc: 'School trip itineraries, accommodation, emergency contacts and map locations.', links: [{ label: 'Play Store', url: 'https://play.google.com/store/apps/details?id=com.essummercamp' }] },
+    { name: 'Adhyayan OTC', tech: 'Flutter, GetX', desc: 'Cross-platform education app with video lessons, e-content, quizzes and courses.', links: [{ label: 'Play Store', url: 'https://play.google.com/store/apps/details?id=com.adhyayan.otc' }] },
   ]},
   { group: 'Healthcare', items: [
-    { name: 'MyCare Patient & Doctor', tech: 'Java, MVC', desc: 'Connects patients with doctors, hospitals, pharmacies and laboratories; customized for multiple countries.' },
+    { name: 'MyCare Patient & Doctor', tech: 'Java, MVC', desc: 'Connects patients with doctors, hospitals, pharmacies and laboratories; customized for multiple countries.', links: [{ label: 'Play Store', url: 'https://play.google.com/store/apps/details?id=com.mycarepatient_india' }] },
   ]},
   { group: 'AI / ML', items: [
-    { name: 'Vinora', tech: 'Kotlin, MVVM, Navigation Graph', desc: 'Wine app with AI-based detection that returns wine details.' },
+    { name: 'Vinora', tech: 'Kotlin, MVVM, Navigation Graph', desc: 'Wine app with AI-based detection that returns wine details.', links: [{ label: 'Play Store', url: 'https://play.google.com/store/apps/details?id=com.vinora' }] },
   ]},
   { group: 'Other applications', items: [
-    { name: 'OXYGENE', tech: 'Java, RxJava', desc: 'Snow-day planning: lessons, bookings and equipment rentals. Sole app developer.', caps: 'Stripe, WebSocket chat, XMPP, QR scanning, localization' },
-    { name: 'Good for the Swole', tech: 'Kotlin, MVVM', desc: 'Pre- and post-natal workout programs with follow-along videos. Single app developer.', caps: 'Stripe, ExoPlayer, Socket.IO' },
+    { name: 'OXYGENE', tech: 'Java, RxJava', desc: 'Snow-day planning: lessons, bookings and equipment rentals. Sole app developer.', caps: 'Stripe, WebSocket chat, XMPP, QR scanning, localization', links: [{ label: 'Play Store', url: 'https://play.google.com/store/apps/details?id=com.oxygene' }] },
+    { name: 'Good for the Swole', tech: 'Kotlin, MVVM', desc: 'Pre- and post-natal workout programs with follow-along videos. Single app developer.', caps: 'Stripe, ExoPlayer, Socket.IO', links: [{ label: 'Play Store', url: 'https://play.google.com/store/apps/details?id=com.goodfortheswole' }] },
     { name: 'Beautihub Pro', tech: 'Kotlin, MVVM', desc: 'Two apps, for customers and freelancers.', caps: 'Multi-auth, Stripe, FCM' },
-    { name: 'Smart In Out', tech: 'Java, RxJava', desc: 'Leave management: apply, approve and track requests.' },
-    { name: 'CareerHub · Insidetechie', tech: 'Kotlin, WebView', desc: 'Job & career app and a blogging app.' },
-    { name: 'P6 · Pixel Free Studio', tech: 'Java, RxJava', desc: 'Risk-management methodology app; native app with a custom Node.js API.' },
+    { name: 'Smart In Out', tech: 'Java, RxJava', desc: 'Leave management: apply, approve and track requests.', links: [{ label: 'Play Store', url: 'https://play.google.com/store/apps/details?id=com.smartinout' }] },
+    { name: 'CareerHub · Insidetechie', tech: 'Kotlin, WebView', desc: 'Job & career app and a blogging app.', links: [
+      { label: 'CareerHub App', url: 'https://play.google.com/store/apps/details?id=com.careerhub.app' },
+      { label: 'Insidetechie App', url: 'https://play.google.com/store/apps/details?id=com.insidetechie.app' },
+    ] },
+    { name: 'P6 · Pixel Free Studio', tech: 'Java, RxJava', desc: 'Risk-management methodology app; native app with a custom Node.js API.', links: [{ label: 'Play Store', url: 'https://play.google.com/store/apps/details?id=com.p6' }] },
   ]},
 ]
 
@@ -124,6 +146,6 @@ export const nav = [['Home','home'],['About','about'],['ZepGo','zepgo'],['Experi
 // ---- SEO (single source for <title>, meta, JSON-LD, llms.txt) ----
 export const seo = {
   title: 'Rahul Zala',
-  description: 'Rahul Zala is an Ahmedabad-based Mobile Tech Lead and founder of ZepGo, building Android, Kotlin Multiplatform and Flutter products.',
-  ogDescription: 'Mobile Tech Lead and founder of ZepGo. Android, Kotlin Multiplatform and Flutter products, from POS and kiosk systems to education and healthcare apps.',
+  description: 'Rahul Zala is an Ahmedabad-based cross-platform app developer for Android and iOS, full-stack API developer, and product manager.',
+  ogDescription: 'Cross-platform Android and iOS apps with Flutter, full-stack API development, and product management. Co-Founder at Appora Technologies and founder of ZepGo.',
 }
